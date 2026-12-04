@@ -1,0 +1,2 @@
+import {json,fail,requireAdmin,body} from '../../../_lib.js';
+export async function onRequestPatch({request,env,params}){const a=await requireAdmin(request,env);if(a.response)return a.response;const d=await body(request);if(![0,1].includes(d?.active))return fail('Status inválido.');const r=await env.DB.prepare('UPDATE plans SET active=? WHERE id=?').bind(d.active,params.id).run();return r.meta.changes?json({ok:true}):fail('Plano não encontrado.',404)}

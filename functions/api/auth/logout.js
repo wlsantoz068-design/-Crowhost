@@ -1,0 +1,1 @@
+import {json,sha,getCookie} from '../../_lib.js';export async function onRequestPost({request,env}){const token=getCookie(request,'ch_session');if(token)await env.DB.prepare('DELETE FROM sessions WHERE token_hash=?').bind(await sha(token)).run();return json({ok:true},200,{'Set-Cookie':'ch_session=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0'})}

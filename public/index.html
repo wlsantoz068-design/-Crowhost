@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d1a">
+  <meta name="description" content="CrowHost .rs — infraestrutura para seus projetos online.">
+  <title>CrowHost .rs — Hospedagem de sites</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#inicio" aria-label="CrowHost início"><span class="brand-mark">.rs</span><span>CrowHost</span></a>
+  <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu">☰</button>
+  <nav id="nav"><a href="#inicio">Início</a><a href="#recursos">Recursos</a><a href="#planos">Planos</a><a href="#suporte">Suporte</a></nav>
+  <div class="nav-actions"><button class="btn btn-ghost" data-open="login">Entrar</button><button class="btn btn-primary" data-open="register">Criar conta</button></div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> SUA IDEIA MERECE ESTAR ONLINE</div>
+    <h1>Seu próximo projeto começa <span>com uma boa hospedagem.</span></h1>
+    <p>Uma plataforma simples para organizar seus sites, acompanhar solicitações e cuidar dos seus projetos em um só lugar.</p>
+    <div class="hero-actions"><button class="btn btn-primary btn-large" data-open="register">Começar agora <b>→</b></button><a class="btn btn-ghost btn-large" href="#recursos">Conhecer a plataforma</a></div>
+    <div class="hero-note"><span>✓</span> Painel intuitivo <span>✓</span> Suporte organizado <span>✓</span> Gestão centralizada</div>
+  </div>
+  <div class="hero-art">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="server-card">
+      <div class="server-head"><span class="dot green"></span><span class="dot yellow"></span><span class="dot red"></span><small>crowhost.panel</small></div>
+      <div class="server-logo">.rs</div><div class="server-status"><i></i> Plataforma pronta para seu projeto</div>
+      <div class="server-lines"><span></span><span></span><span></span></div>
+      <div class="server-bottom"><div><small>GESTÃO</small><b>Centralizada</b></div><div><small>ACESSO</small><b>24 horas</b></div></div>
+    </div>
+    <div class="floating-chip chip-a">⌁ Painel do cliente</div><div class="floating-chip chip-b">✦ Feito para crescer</div>
+  </div>
+</section>
+
+<section class="trust-strip"><span>UMA BASE PARA SEUS PROJETOS</span><b>Sites</b><b>Projetos</b><b>Domínios</b><b>Suporte</b><b>Controle</b></section>
+
+<section class="section" id="recursos">
+  <div class="section-heading"><div class="eyebrow">SUA OPERAÇÃO EM UM SÓ LUGAR</div><h2>Mais controle. Menos complicação.</h2><p>Ferramentas para acompanhar sua conta e suas solicitações com clareza.</p></div>
+  <div class="feature-grid">
+    <article class="feature"><div class="feature-icon">▦</div><h3>Painel do cliente</h3><p>Acompanhe seus pedidos, serviços e chamados em uma área exclusiva.</p></article>
+    <article class="feature"><div class="feature-icon">⌘</div><h3>Gestão de solicitações</h3><p>Envie pedidos de hospedagem e acompanhe o status pelo painel.</p></article>
+    <article class="feature"><div class="feature-icon">♧</div><h3>Suporte organizado</h3><p>Abra chamados e mantenha suas conversas de suporte registradas.</p></article>
+  </div>
+</section>
+
+<section class="plans-section" id="planos">
+  <div class="section-heading"><div class="eyebrow">HOSPEDAGEM CROWHOST</div><h2>Seu espaço começa aqui.</h2><p>Os planos serão publicados em breve. Estamos preparando as opções para você.</p></div>
+  <div class="empty-plans"><div class="empty-icon">✧</div><h3>Planos em preparação</h3><p>Em breve você poderá comparar recursos e escolher a hospedagem ideal para seu projeto.</p><button class="btn btn-primary" data-open="register">Criar minha conta</button></div>
+</section>
+
+<section class="cta" id="suporte"><div><div class="eyebrow">VAMOS COMEÇAR?</div><h2>Prepare sua conta para o próximo projeto.</h2><p>Crie seu acesso e acompanhe tudo pelo painel CrowHost.</p></div><button class="btn btn-light btn-large" data-open="register">Criar conta grátis →</button></section>
+</main>
+
+<footer><a class="brand" href="#inicio"><span class="brand-mark">.rs</span><span>CrowHost</span></a><p>© <span id="year"></span> CrowHost. Todos os direitos reservados.</p><div><a href="#suporte">Suporte</a><a href="#" data-open="login">Área do cliente</a></div></footer>
+
+<div class="modal-backdrop" id="modal" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true">
+  <button class="modal-close" id="closeModal" aria-label="Fechar">×</button>
+  <div class="modal-brand"><span class="brand-mark">.rs</span> CrowHost</div>
+  <div id="authView">
+    <h2 id="modalTitle">Acesse sua conta</h2><p id="modalDesc">Entre para gerenciar seus projetos.</p>
+    <form id="authForm"><div id="nameField" class="field hidden"><label for="authName">Nome</label><input id="authName" autocomplete="name" maxlength="80"></div>
+      <div class="field"><label for="authEmail">E-mail</label><input id="authEmail" type="email" autocomplete="email" required maxlength="190"></div>
+      <div class="field"><label for="authPassword">Senha</label><input id="authPassword" type="password" autocomplete="current-password" minlength="8" required></div>
+      <button class="btn btn-primary full" id="authSubmit">Entrar</button><p class="form-error" id="authError"></p>
+    </form><p class="switch-auth" id="switchAuth">Ainda não tem conta? <button type="button" data-switch="register">Criar conta</button></p>
+  </div>
+</section></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="/app.js" defer></script>
+</body></html>

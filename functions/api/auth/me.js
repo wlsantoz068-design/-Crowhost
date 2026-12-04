@@ -1,0 +1,1 @@
+import {json,fail,currentUser} from '../../_lib.js';export async function onRequestGet({request,env}){const user=await currentUser(request,env);return user?json({user}):fail('Não autenticado.',401)}
